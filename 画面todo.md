@@ -1,1 +1,2 @@
+画面todoは以下を参照してください
 https://docs.google.com/spreadsheets/d/1XoH2EksuWunmIpmmibDbRkgaGZLSGJKgXSDlKDHfQbk/edit?usp=sharing
